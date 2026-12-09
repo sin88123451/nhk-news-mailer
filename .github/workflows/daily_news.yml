@@ -2,7 +2,7 @@ name: Morning News Mailer (NHK + Yahoo)
 
 on:
   schedule:
-    - cron: "57 19 * * *"   # 毎日 19:57 UTC = 翌朝 04:57 JST
+    - cron: "0 14 * * *"   # 毎日 14:00 UTC = 23:00 JST（約8時間遅延で7:00 JST着見込み）
   workflow_dispatch:
 
 jobs:
