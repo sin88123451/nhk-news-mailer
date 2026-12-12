@@ -1,9 +1,7 @@
 name: Morning News Mailer (NHK + Yahoo)
 
 on:
-  schedule:
-    - cron: "0 14 * * *"   # 毎日 14:00 UTC = 23:00 JST（約8時間遅延で7:00 JST着見込み）
-  workflow_dispatch:
+  workflow_dispatch:  # ローカル実行に移行のためスケジュール無効化（手動実行のみ）
 
 jobs:
   send-news:
